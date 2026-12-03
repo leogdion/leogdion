@@ -111,11 +111,11 @@ Bushel is the macOS virtual machine app for developers who want to be rigorous a
 
 ## Recent Activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#91](https://github.com/brightdigit/KeynoteKit/pull/91) in [brightdigit/KeynoteKit](https://github.com/brightdigit/KeynoteKit)
-2. 💪 Opened PR [#186](https://github.com/brightdigit/brightdigit.com/pull/186) in [brightdigit/brightdigit.com](https://github.com/brightdigit/brightdigit.com)
-3. 🎉 Merged PR [#181](https://github.com/brightdigit/brightdigit.com/pull/181) in [brightdigit/brightdigit.com](https://github.com/brightdigit/brightdigit.com)
-4. 💪 Opened PR [#1](https://github.com/brightdigit/EggsaKit/pull/1) in [brightdigit/EggsaKit](https://github.com/brightdigit/EggsaKit)
-5. 🎉 Merged PR [#185](https://github.com/brightdigit/brightdigit.com/pull/185) in [brightdigit/brightdigit.com](https://github.com/brightdigit/brightdigit.com)
+1. ❗ Opened issue [#518](https://github.com/brightdigit/MistKit/issues/518) in [brightdigit/MistKit](https://github.com/brightdigit/MistKit)
+2. ❗ Opened issue [#187](https://github.com/brightdigit/brightdigit.com/issues/187) in [brightdigit/brightdigit.com](https://github.com/brightdigit/brightdigit.com)
+3. ℹ️ Labeled issue [#187](https://github.com/brightdigit/brightdigit.com/issues/187) in [brightdigit/brightdigit.com](https://github.com/brightdigit/brightdigit.com)
+4. ℹ️ Labeled issue [#187](https://github.com/brightdigit/brightdigit.com/issues/187) in [brightdigit/brightdigit.com](https://github.com/brightdigit/brightdigit.com)
+5. ℹ️ Labeled issue [#518](https://github.com/brightdigit/MistKit/issues/518) in [brightdigit/MistKit](https://github.com/brightdigit/MistKit)
 <!--END_SECTION:activity-->
 
 ## I have collaborated on apps for
