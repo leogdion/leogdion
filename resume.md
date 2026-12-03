@@ -36,7 +36,7 @@ Since 2012, BrightDigit specializes in full-stack Swift development, including s
 * **CI/CD**: Set up and maintain CI/CD pipelines for clients and BrightDigit projects with GitHub Actions, GitLab CI and Fastlane, including automated building, testing and release of Swift apps and packages across Apple platforms and Linux
 * **Cross-Stack Development**: Lead development across iOS, macOS, watchOS, web, and server platforms using Swift, JavaScript, and modern web technologies
 * **Remote Team Leadership**: Lead distributed development teams and collaborate with clients across multiple time zones
-* **Technical Evangelism**: Present at conferences and produce educational content on server-side Swift, cloud architecture and agentic development, including "Vibe Coding" talks and an automation workshop at Beer City Code 2026 and swiftCon at next.app devcon Berlin 2026
+* **Technical Evangelism**: Present at conferences and produce educational content on server-side Swift, cloud architecture and agentic development, including 2026 talks and workshops at Swift Craft (CloudKit as Your Backend; Automation workshop), Beer City Code (Vibe Coding), iOSDevUK (CloudKit as Your Backend: From iOS to Server-Side Swift) and swiftCon at next.app devcon Berlin (Automation workshop), with CodeMash 2027 (CloudKit as Your Backend) upcoming
 
 ### [Meijer](http://meijer.com/) *Senior iOS Engineer & Technical Lead* 
 
