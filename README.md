@@ -111,11 +111,11 @@ Bushel is the macOS virtual machine app for developers who want to be rigorous a
 
 ## Recent Activity
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#518](https://github.com/brightdigit/MistKit/issues/518) in [brightdigit/MistKit](https://github.com/brightdigit/MistKit)
-2. ❗ Opened issue [#187](https://github.com/brightdigit/brightdigit.com/issues/187) in [brightdigit/brightdigit.com](https://github.com/brightdigit/brightdigit.com)
-3. ℹ️ Labeled issue [#187](https://github.com/brightdigit/brightdigit.com/issues/187) in [brightdigit/brightdigit.com](https://github.com/brightdigit/brightdigit.com)
-4. ℹ️ Labeled issue [#187](https://github.com/brightdigit/brightdigit.com/issues/187) in [brightdigit/brightdigit.com](https://github.com/brightdigit/brightdigit.com)
-5. ℹ️ Labeled issue [#518](https://github.com/brightdigit/MistKit/issues/518) in [brightdigit/MistKit](https://github.com/brightdigit/MistKit)
+1. 🎉 Merged PR [#10](https://github.com/leogdion/leogdion/pull/10) in [leogdion/leogdion](https://github.com/leogdion/leogdion)
+2. 🔒 Closed issue [#8](https://github.com/leogdion/leogdion/issues/8) in [leogdion/leogdion](https://github.com/leogdion/leogdion)
+3. 🎉 Merged PR [#9](https://github.com/leogdion/leogdion/pull/9) in [leogdion/leogdion](https://github.com/leogdion/leogdion)
+4. 🎉 Merged PR [#2](https://github.com/brightdigit/EggsaKit/pull/2) in [brightdigit/EggsaKit](https://github.com/brightdigit/EggsaKit)
+5. 🎉 Merged PR [#4](https://github.com/brightdigit/EggsaKit/pull/4) in [brightdigit/EggsaKit](https://github.com/brightdigit/EggsaKit)
 <!--END_SECTION:activity-->
 
 ## I have collaborated on apps for
