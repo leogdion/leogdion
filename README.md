@@ -111,11 +111,11 @@ Bushel is the macOS virtual machine app for developers who want to be rigorous a
 
 ## Recent Activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#519](https://github.com/brightdigit/MistKit/pull/519) in [brightdigit/MistKit](https://github.com/brightdigit/MistKit)
-2. 💪 Opened PR [#4](https://github.com/brightdigit/skills/pull/4) in [brightdigit/skills](https://github.com/brightdigit/skills)
-3. ❗ Opened issue [#205](https://github.com/brightdigit/atleast.app/issues/205) in [brightdigit/atleast.app](https://github.com/brightdigit/atleast.app)
-4. ℹ️ Labeled issue [#205](https://github.com/brightdigit/atleast.app/issues/205) in [brightdigit/atleast.app](https://github.com/brightdigit/atleast.app)
-5. ℹ️ Labeled issue [#205](https://github.com/brightdigit/atleast.app/issues/205) in [brightdigit/atleast.app](https://github.com/brightdigit/atleast.app)
+1. ℹ️ Labeled issue [#34](https://github.com/brightdigit/mistico.dev/issues/34) in [brightdigit/mistico.dev](https://github.com/brightdigit/mistico.dev)
+2. ❗ Opened issue [#34](https://github.com/brightdigit/mistico.dev/issues/34) in [brightdigit/mistico.dev](https://github.com/brightdigit/mistico.dev)
+3. ℹ️ Labeled issue [#36](https://github.com/brightdigit/tesserclip.com/issues/36) in [brightdigit/tesserclip.com](https://github.com/brightdigit/tesserclip.com)
+4. ❗ Opened issue [#36](https://github.com/brightdigit/tesserclip.com/issues/36) in [brightdigit/tesserclip.com](https://github.com/brightdigit/tesserclip.com)
+5. ℹ️ Labeled issue [#33](https://github.com/brightdigit/mistico.dev/issues/33) in [brightdigit/mistico.dev](https://github.com/brightdigit/mistico.dev)
 <!--END_SECTION:activity-->
 
 ## I have collaborated on apps for
