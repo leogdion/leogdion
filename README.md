@@ -111,11 +111,11 @@ Bushel is the macOS virtual machine app for developers who want to be rigorous a
 
 ## Recent Activity
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#34](https://github.com/brightdigit/mistico.dev/issues/34) in [brightdigit/mistico.dev](https://github.com/brightdigit/mistico.dev)
-2. ❗ Opened issue [#34](https://github.com/brightdigit/mistico.dev/issues/34) in [brightdigit/mistico.dev](https://github.com/brightdigit/mistico.dev)
-3. ℹ️ Labeled issue [#36](https://github.com/brightdigit/tesserclip.com/issues/36) in [brightdigit/tesserclip.com](https://github.com/brightdigit/tesserclip.com)
-4. ❗ Opened issue [#36](https://github.com/brightdigit/tesserclip.com/issues/36) in [brightdigit/tesserclip.com](https://github.com/brightdigit/tesserclip.com)
-5. ℹ️ Labeled issue [#33](https://github.com/brightdigit/mistico.dev/issues/33) in [brightdigit/mistico.dev](https://github.com/brightdigit/mistico.dev)
+1. 🔒 Closed issue [#13](https://github.com/brightdigit/mistico.dev/issues/13) in [brightdigit/mistico.dev](https://github.com/brightdigit/mistico.dev)
+2. 🗣 Commented on [#13](https://github.com/brightdigit/mistico.dev/issues/13#issuecomment-7607391106) in [brightdigit/mistico.dev](https://github.com/brightdigit/mistico.dev)
+3. 🔒 Closed issue [#11](https://github.com/brightdigit/mistico.dev/issues/11) in [brightdigit/mistico.dev](https://github.com/brightdigit/mistico.dev)
+4. 🗣 Commented on [#11](https://github.com/brightdigit/mistico.dev/issues/11#issuecomment-7607389846) in [brightdigit/mistico.dev](https://github.com/brightdigit/mistico.dev)
+5. 🔒 Closed issue [#9](https://github.com/brightdigit/mistico.dev/issues/9) in [brightdigit/mistico.dev](https://github.com/brightdigit/mistico.dev)
 <!--END_SECTION:activity-->
 
 ## I have collaborated on apps for
