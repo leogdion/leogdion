@@ -111,11 +111,11 @@ Bushel is the macOS virtual machine app for developers who want to be rigorous a
 
 ## Recent Activity
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#13](https://github.com/brightdigit/mistico.dev/issues/13) in [brightdigit/mistico.dev](https://github.com/brightdigit/mistico.dev)
-2. 🗣 Commented on [#13](https://github.com/brightdigit/mistico.dev/issues/13#issuecomment-7607391106) in [brightdigit/mistico.dev](https://github.com/brightdigit/mistico.dev)
-3. 🔒 Closed issue [#11](https://github.com/brightdigit/mistico.dev/issues/11) in [brightdigit/mistico.dev](https://github.com/brightdigit/mistico.dev)
-4. 🗣 Commented on [#11](https://github.com/brightdigit/mistico.dev/issues/11#issuecomment-7607389846) in [brightdigit/mistico.dev](https://github.com/brightdigit/mistico.dev)
-5. 🔒 Closed issue [#9](https://github.com/brightdigit/mistico.dev/issues/9) in [brightdigit/mistico.dev](https://github.com/brightdigit/mistico.dev)
+1. 💪 Opened PR [#188](https://github.com/brightdigit/brightdigit.com/pull/188) in [brightdigit/brightdigit.com](https://github.com/brightdigit/brightdigit.com)
+2. ℹ️ Labeled issue [#56](https://github.com/brightdigit/SwoopMistKit/issues/56) in [brightdigit/SwoopMistKit](https://github.com/brightdigit/SwoopMistKit)
+3. ❗ Opened issue [#56](https://github.com/brightdigit/SwoopMistKit/issues/56) in [brightdigit/SwoopMistKit](https://github.com/brightdigit/SwoopMistKit)
+4. ℹ️ Labeled issue [#55](https://github.com/brightdigit/SwoopMistKit/issues/55) in [brightdigit/SwoopMistKit](https://github.com/brightdigit/SwoopMistKit)
+5. ❗ Opened issue [#55](https://github.com/brightdigit/SwoopMistKit/issues/55) in [brightdigit/SwoopMistKit](https://github.com/brightdigit/SwoopMistKit)
 <!--END_SECTION:activity-->
 
 ## I have collaborated on apps for
