@@ -111,11 +111,11 @@ Bushel is the macOS virtual machine app for developers who want to be rigorous a
 
 ## Recent Activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#520](https://github.com/brightdigit/MistKit/pull/520) in [brightdigit/MistKit](https://github.com/brightdigit/MistKit)
-2. ℹ️ Labeled issue [#58](https://github.com/brightdigit/SwoopMistKit/issues/58) in [brightdigit/SwoopMistKit](https://github.com/brightdigit/SwoopMistKit)
-3. ❗ Opened issue [#58](https://github.com/brightdigit/SwoopMistKit/issues/58) in [brightdigit/SwoopMistKit](https://github.com/brightdigit/SwoopMistKit)
-4. 💪 Opened PR [#57](https://github.com/brightdigit/SwoopMistKit/pull/57) in [brightdigit/SwoopMistKit](https://github.com/brightdigit/SwoopMistKit)
-5. 🎉 Merged PR [#22](https://github.com/brightdigit/standards/pull/22) in [brightdigit/standards](https://github.com/brightdigit/standards)
+1. 💪 Opened PR [#63](https://github.com/brightdigit/SwoopMistKit/pull/63) in [brightdigit/SwoopMistKit](https://github.com/brightdigit/SwoopMistKit)
+2. 🎉 Merged PR [#61](https://github.com/brightdigit/SwoopMistKit/pull/61) in [brightdigit/SwoopMistKit](https://github.com/brightdigit/SwoopMistKit)
+3. 🎉 Merged PR [#60](https://github.com/brightdigit/SwoopMistKit/pull/60) in [brightdigit/SwoopMistKit](https://github.com/brightdigit/SwoopMistKit)
+4. 🎉 Merged PR [#57](https://github.com/brightdigit/SwoopMistKit/pull/57) in [brightdigit/SwoopMistKit](https://github.com/brightdigit/SwoopMistKit)
+5. ℹ️ Labeled issue [#37](https://github.com/brightdigit/tesserclip.com/issues/37) in [brightdigit/tesserclip.com](https://github.com/brightdigit/tesserclip.com)
 <!--END_SECTION:activity-->
 
 ## I have collaborated on apps for
