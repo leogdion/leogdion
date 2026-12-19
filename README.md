@@ -111,11 +111,11 @@ Bushel is the macOS virtual machine app for developers who want to be rigorous a
 
 ## Recent Activity
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#73](https://github.com/brightdigit/SwoopMistKit/issues/73) in [brightdigit/SwoopMistKit](https://github.com/brightdigit/SwoopMistKit)
-2. ❗ Opened issue [#73](https://github.com/brightdigit/SwoopMistKit/issues/73) in [brightdigit/SwoopMistKit](https://github.com/brightdigit/SwoopMistKit)
-3. ❗ Opened issue [#6](https://github.com/brightdigit/skills/issues/6) in [brightdigit/skills](https://github.com/brightdigit/skills)
-4. ❗ Opened issue [#524](https://github.com/brightdigit/MistKit/issues/524) in [brightdigit/MistKit](https://github.com/brightdigit/MistKit)
-5. ℹ️ Labeled issue [#128](https://github.com/brightdigit/swift-build/issues/128) in [brightdigit/swift-build](https://github.com/brightdigit/swift-build)
+1. ❗ Opened issue [#26](https://github.com/brightdigit/StealthyStash/issues/26) in [brightdigit/StealthyStash](https://github.com/brightdigit/StealthyStash)
+2. ❗ Opened issue [#4](https://github.com/brightdigit/RouteGroups/issues/4) in [brightdigit/RouteGroups](https://github.com/brightdigit/RouteGroups)
+3. ❗ Opened issue [#23](https://github.com/brightdigit/FelinePine/issues/23) in [brightdigit/FelinePine](https://github.com/brightdigit/FelinePine)
+4. ❗ Opened issue [#8](https://github.com/brightdigit/Canary/issues/8) in [brightdigit/Canary](https://github.com/brightdigit/Canary)
+5. ❗ Opened issue [#525](https://github.com/brightdigit/MistKit/issues/525) in [brightdigit/MistKit](https://github.com/brightdigit/MistKit)
 <!--END_SECTION:activity-->
 
 ## I have collaborated on apps for
