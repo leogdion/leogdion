@@ -111,11 +111,11 @@ Bushel is the macOS virtual machine app for developers who want to be rigorous a
 
 ## Recent Activity
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#26](https://github.com/brightdigit/StealthyStash/issues/26) in [brightdigit/StealthyStash](https://github.com/brightdigit/StealthyStash)
-2. ❗ Opened issue [#4](https://github.com/brightdigit/RouteGroups/issues/4) in [brightdigit/RouteGroups](https://github.com/brightdigit/RouteGroups)
-3. ❗ Opened issue [#23](https://github.com/brightdigit/FelinePine/issues/23) in [brightdigit/FelinePine](https://github.com/brightdigit/FelinePine)
-4. ❗ Opened issue [#8](https://github.com/brightdigit/Canary/issues/8) in [brightdigit/Canary](https://github.com/brightdigit/Canary)
-5. ❗ Opened issue [#525](https://github.com/brightdigit/MistKit/issues/525) in [brightdigit/MistKit](https://github.com/brightdigit/MistKit)
+1. ❗ Opened issue [#75](https://github.com/brightdigit/SwoopMistKit/issues/75) in [brightdigit/SwoopMistKit](https://github.com/brightdigit/SwoopMistKit)
+2. ❗ Opened issue [#74](https://github.com/brightdigit/SwoopMistKit/issues/74) in [brightdigit/SwoopMistKit](https://github.com/brightdigit/SwoopMistKit)
+3. ❗ Opened issue [#26](https://github.com/brightdigit/StealthyStash/issues/26) in [brightdigit/StealthyStash](https://github.com/brightdigit/StealthyStash)
+4. ❗ Opened issue [#4](https://github.com/brightdigit/RouteGroups/issues/4) in [brightdigit/RouteGroups](https://github.com/brightdigit/RouteGroups)
+5. ❗ Opened issue [#23](https://github.com/brightdigit/FelinePine/issues/23) in [brightdigit/FelinePine](https://github.com/brightdigit/FelinePine)
 <!--END_SECTION:activity-->
 
 ## I have collaborated on apps for
