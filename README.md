@@ -111,11 +111,11 @@ Bushel is the macOS virtual machine app for developers who want to be rigorous a
 
 ## Recent Activity
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#10](https://github.com/brightdigit/StealthyStash/pull/10) in [brightdigit/StealthyStash](https://github.com/brightdigit/StealthyStash)
-2. 💪 Opened PR [#206](https://github.com/brightdigit/atleast.app/pull/206) in [brightdigit/atleast.app](https://github.com/brightdigit/atleast.app)
-3. 🗣 Commented on [#15](https://github.com/brightdigit/skills/pull/15#issuecomment-8072559835) in [brightdigit/skills](https://github.com/brightdigit/skills)
-4. 🗣 Commented on [#7](https://github.com/brightdigit/skills/issues/7#issuecomment-8072559851) in [brightdigit/skills](https://github.com/brightdigit/skills)
-5. 🗣 Commented on [#12](https://github.com/brightdigit/skills/issues/12#issuecomment-8072559829) in [brightdigit/skills](https://github.com/brightdigit/skills)
+1. 💪 Opened PR [#207](https://github.com/brightdigit/atleast.app/pull/207) in [brightdigit/atleast.app](https://github.com/brightdigit/atleast.app)
+2. 🎉 Merged PR [#206](https://github.com/brightdigit/atleast.app/pull/206) in [brightdigit/atleast.app](https://github.com/brightdigit/atleast.app)
+3. 🔒 Closed issue [#205](https://github.com/brightdigit/atleast.app/issues/205) in [brightdigit/atleast.app](https://github.com/brightdigit/atleast.app)
+4. ❌ Closed PR [#10](https://github.com/brightdigit/StealthyStash/pull/10) in [brightdigit/StealthyStash](https://github.com/brightdigit/StealthyStash)
+5. 💪 Opened PR [#206](https://github.com/brightdigit/atleast.app/pull/206) in [brightdigit/atleast.app](https://github.com/brightdigit/atleast.app)
 <!--END_SECTION:activity-->
 
 ## I have collaborated on apps for
